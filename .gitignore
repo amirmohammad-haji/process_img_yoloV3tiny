@@ -1,0 +1,23 @@
+# پوشه بیلد (هر چی داخلشه حذف میشه از track شدن)
+build/
+
+# فایل‌های اجرایی ویندوز
+*.exe
+
+# فایل‌های کاربر Qt Creator (تنظیمات شخصی محیط)
+*.user
+*.user.*
+
+# لاگ و کش‌های موقتی
+*.log
+*.cache
+
+# پوشه‌های CMake اضافی
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# فایل‌های موقتی
+*.autosave
+*.qmlproject.user

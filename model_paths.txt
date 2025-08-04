@@ -1,0 +1,3 @@
+model/yolov3-tiny.cfg
+model/yolov3-tiny.weights
+model/coco.names
